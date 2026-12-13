@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRACTO</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <style>
+    .cards {
+      max-width: 850px;
+    }
+
+    .concern {
+      width: 80%;
+    }
+
+    .footer {
+      background-color: #28328C;
+    }
+
+    .navigation {
+      color: #28328C;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+    .navigation .blue-dot {
+    width: 12px;
+    height: 12px;
+}
+
+    .nav-link {
+      font-size: 13px;
+    }
+
+    .footer h6 {
+      margin-bottom: 10px;
+    }
+
+    .logo-dot {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+    }
+
+    .blue-dot {
+      width: 20px;
+      height: 20px;
+      background-color: #2bb9d6;
+      border-radius: 50%;
+      display: inline-block;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white p-3 border-bottom">
+    <div class="container-fluid">
+
+      <a class=" navigation navbar-brand fw-bold fs-3 " href="#">
+        <span class="blue-dot"></span>practo<span class="blue-dot"></span></a>
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav me-auto">
+
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#">Find Doctors</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#">Video Consultation</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#">Lab Tests</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#">Surgeries</a>
+          </li>
+
+        </ul>
+
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              For Corporates
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Health and Wellness Plan</a></li>
+              <li><a class="dropdown-item" href="#">Group Insurance</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              For Providers</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Practo Assured</a></li>
+              <li><a class="dropdown-item" href="#">Practo Prime</a></li>
+              <li><a class="dropdown-item" href="#">Software for Providers</a></li>
+              <li><a class="dropdown-item" href="#">List Your Practice for free</a></li>
+              <li><a class="dropdown-item" href="#">ABDM</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              Security and Help</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Data Security</a></li>
+              <li><a class="dropdown-item" href="#">Help</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item ms-lg-2">
+            <button class="btn btn-outline-primary" type="button">Login/Sign up</button>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <form class="d-flex" role="search">
+      <div class="input-group d-flex justify-content-center align-items-center me-2 border border-0">
+        <i class="fa-solid fa-location-dot"></i>
+        <input class="form-control me-2 border-0" type="text" placeholder="Enter location" />
+      </div>
+      <div class="input-group d-flex justify-content-center align-items-center border border-0">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input class="form-control me-2 border-0" type="text" placeholder="Search Doctors, Clinics, Hospitals" />
+      </div>
+    </form>
+  </div>
+
+  <div class="container cards">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 mt-5 mx-auto">
+      <div class="col">
+        <div class="card h-100 p-2 rounded-5  	bg-info-subtle">
+          <img
+            src="https://www.practostatic.com/consumer-home/desktop/images/1597423628/dweb_instant_video_consulation.png"
+            class="card-img-top h-50" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Instant Video Consultation</h5>
+            <p class="card-text">Connect within 60secs</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 p-2 rounded-5 overflow-hidden 	bg-primary-subtle">
+          <img src="https://www.practostatic.com/consumer-home/desktop/images/1597423628/dweb_find_doctors.png"
+            class="card-img-top h-50" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Find Doctors Near You</h5>
+            <p class="card-text">Confirmed Appointments</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 p-2 rounded-5 overflow-hidden bg-primary-subtle">
+          <img src="https://www.practostatic.com/consumer-home/desktop/images/1597423628/dweb_lab_tests.png"
+            class="card-img-top h-50" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Lab Tests</h5>
+            <p class="card-text">Safe and Trusted Lab Tests</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 p-2 rounded-5 overflow-hidden bg-info-subtle">
+          <img src="https://www.practostatic.com/home/surgeries-2b.png" class="card-img-top h-50" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Surgeries</h5>
+            <p class="card-text">Book Surgeries with Top Doctors</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <div class="row align-items-center justify-content-evenly">
+      <div class="col-md-8">
+        <h2>Consult top doctors online for any health concern</h2>
+        <p>Private online consultations with verified doctors in all specialists</p>
+      </div>
+      <div class="col-md-auto">
+        <a href="#" class="btn btn-outline-primary">View All Specialities</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container px-2 mt-5 concern ">
+    <div class="row row-cols-sm-2- row-cols-md-3 row-cols-lg-6 text-center gx-4 gy-3  mx-auto ">
+      <div class="col">
+        <div class="card border-0 text-center h-100">
+          <img src="https://www.practostatic.com/consult/consult-home/symptoms_icon/irregular-painful+period.png"
+            class="rounded-circle img-fluid w-75 mx-auto" alt="...">
+          <div class="card-body">
+            <h6 class="card-title">Period doubts or Pregnancy</h6>
+            <a href="#" class="text-info fs-6  text-decoration-none">CONSULT NOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card border-0 text-center h-100">
+          <img src="https://www.practostatic.com/consult/consult-home/symptoms_icon/Acne.png"
+            class="rounded-circle img-fluid w-75 mx-auto" alt="...">
+          <div class="card-body">
+            <h6 class="card-title">Acne,Pimple or skin Issues</h6>
+            <a href="#" class="text-info fs-6 text-decoration-none">CONSULT NOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card border-0 text-center h-100">
+          <img src="https://www.practo.com/consult/static/images/top-speciality-sexology.svg"
+            class="rounded-circle img-fluid w-75 mx-auto" alt="...">
+          <div class="card-body">
+            <h6 class="card-title">Performance Issues in Bed </h6>
+            <a href="#" class="text-info fs-6 text-decoration-none">CONSULT NOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card border-0 text-center h-100">
+          <img src="https://www.practostatic.com/consult/consult-home/symptoms_icon/coughing.png"
+            class="rounded-circle img-fluid w-75 mx-auto" alt="...">
+          <div class="card-body">
+            <h6 class="card-title">Cold,Cough or Fever</h6>
+            <a href="#" class="text-info fs-6 text-decoration-none">CONSULT NOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card border-0 text-center h-100">
+          <img src="https://www.practo.com/consult/static/images/top-speciality-pediatric.svg"
+            class="rounded-circle img-fluid w-75 mx-auto" alt="...">
+          <div class="card-body">
+            <h6 class="card-title">Child not Feeling well</h6>
+            <a href="#" class="text-info fs-6 text-decoration-none ">CONSULT NOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card border-0 text-center h-100">
+          <img src="https://www.practostatic.com/acred/search-assets/2/12-mental-wellness.png"
+            class="rounded-circle img-fluid w-75 mx-auto" alt="...">
+          <div class="card-body">
+            <h6 class="card-title">Depression or Anxiety</h6>
+            <a href="#" class="text-info fs-6 text-decoration-none">CONSULT NOW</a>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+
+  <div class="container mt-3 ">
+    <div class="row">
+      <div class="col-md-12">
+        <h3>Book an appointment for an in-clinic consultation</h3>
+        <p>Find experienced doctors across all specialties</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-inner">
+
+        <!-- First slide -->
+        <div class="carousel-item active">
+          <div class="row g-4">
+
+            <div class="col-md-3 col-6">
+              <div class="card">
+                <img src="https://www.practostatic.com/consumer-home/desktop/images/1558283618/sp-dentist@2x.jpg"
+                  class="card-img-top" alt="">
+                <div class="card-body">
+                  <h5>DENTIST</h5>
+                  <p>Teething troubles?<br />Schedule a Dental checkup</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+              <div class="card">
+                <img src="https://www.practostatic.com/consumer-home/desktop/images/1558283618/sp-gynecologist@2x.jpg"
+                  class="card-img-top" alt="">
+                <div class="card-body">
+                  <h5>GYNECOLOGIST</h5>
+                  <p>Explore for women's health and infertility treatments</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+              <div class="card">
+                <img src="https://www.practostatic.com/consumer-home/desktop/images/1558283618/sp-dietitian@2x.jpg"
+                  class="card-img-top" alt="">
+                <div class="card-body">
+                  <h5>DIETICIAN/NUTRITION</h5>
+                  <p>Get guidance on eating right,weight management and sports nutrition</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+              <div class="card">
+                <img
+                  src="https://www.practostatic.com/consumer-home/desktop/images/1558283618/sp-physiotherapist@2x.jpg"
+                  class="card-img-top" alt="">
+                <div class="card-body">
+                  <h5>PHYSIOTHERAPIST</h5>
+                  <p>Pulled a muscle?Get it treated by a physiotherapist</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Second slide -->
+        <div class="carousel-item">
+          <div class="row g-4">
+
+            <div class="col-md-3 col-6">
+              <div class="card">
+                <img
+                  src="https://www.practostatic.com/consumer-home/desktop/images/1558283618/sp-general-surgeon@2x.jpg"
+                  class="card-img-top" alt="">
+                <div class="card-body">
+                  <h5>GENERAL SURGEON</h5>
+                  <p>Need to get operated?Find the right surgeon</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+              <div class="card">
+                <img src="https://www.practostatic.com/consumer-home/desktop/images/1558283618/sp-orthopedist@2x.jpg"
+                  class="card-img-top" alt="">
+                <div class="card-body">
+                  <h5>ORTHOPEDIST</h5>
+                  <p>For bone or joint issues,spinal injuriesand more</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+              <div class="card">
+                <img src="https://www.practostatic.com/consumer-home/desktop/images/1558283618/sp-general-doctor@2x.jpg"
+                  class="card-img-top" alt="">
+                <div class="card-body">
+                  <h5>GENERAL PHYSICIAN</h5>
+                  <p>Find the right family doctor in your neighbourhood</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+              <div class="card">
+                <img src="https://www.practostatic.com/consumer-home/desktop/images/1558283618/sp-pediatrician@2x.jpg"
+                  class="card-img-top" alt="">
+                <div class="card-body">
+                  <h5>PEDIATRICIAN</h5>
+                  <p>Child specialist and doctors for infant</p>
+                </div>
+              </div>
+            </div>
+
+
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Previous button -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle"></span>
+      </button>
+
+      <!-- Next button -->
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle"></span>
+      </button>
+
+    </div>
+
+  </div>
+  <hr class="mx-5">
+
+
+  <div class="container d-flex justify-content-evenly flex-column w-75 mt-5">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 ">
+      <div class="col-lg-6 col-12">
+        <h2>Read top articles from <br /> Health experts</h2>
+        <p>Health articles that keep you informed about good<br />health practices and achieve your goals</p>
+        <a href="#" class="btn btn-info text-white">See All Articles</a>
+      </div>
+      <div class="col-lg-3 p-1 col-6  d-flex flex-column">
+        <img src="https://www.practostatic.com/fit/5fd27b74d9477cb633445cf3f105078bbc479910" alt="" class="w-100">
+        <h6 class="text-success mt-3">CORONAVIRUS</h6>
+        <p>12 coronavirus facts that <br />you should be aware of</p>
+        <h6> Dr.Diana Borgio</h6>
+      </div>
+      <div class="col-lg-3 p-1 col-6 d-flex flex-column">
+        <img src="https://www.practostatic.com/fit/bade52edc7fb158bf627216bf96c2b881a97f30c" alt="" class="w-100">
+        <h6 class="text-success mt-3">VITAMINS AND SUPPLEMENTS</h6>
+        <p>Eating right to build immunity against cold and viral infections</p>
+        <h6> Dr.Diana Borgio</h6>
+      </div>
+
+
+    </div>
+  </div>
+  <hr class="mx-5">
+
+  <div class="container ">
+    <div class=" mx-auto">
+      <div id="userReviewsCarousel" class="carousel slide bg-white" data-bs-ride="carousel" data-bs-interval="3000">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#userReviewsCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#userReviewsCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#userReviewsCarousel" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner text-center">
+
+          <div class="carousel-item active">
+            <div class="p-5 bg-white">
+              <h3 class="p-3 fw-bold">What our users have to say</h3>
+              <p class="fs-4">Very helpful. Far easier than doing same things on computer. <br />Allows quick and easy
+                search with speedy booking. Even maintains history of doctors visited.</p>
+              <h6 class="p-3"><i class="fa-regular fa-circle-user"></i>Amit Sharma</h6>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="p-5 bg-white">
+              <h3 class="p-3 fw-bold">What our users have to say</h3>
+              <p class="fs-4">Very easy to book, maintain history. Hassle free from older <br />versions of booking
+                appointment via telephone.<br />Thanks Practo for making it simple</p>
+              <h6 class="p-3"><i class="fa-regular fa-circle-user"></i>Jyothi Bhatia</h6>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="p-5 bg-white">
+              <h3 class="p-3 fw-bold">What our users have to say</h3>
+              <p class="fs-4">Very good app. Well thought out about booking/rescheduling/<br />canceling an
+                appointment.Also, Doctor's feedback mechanism <br />is good and describes all the basics in a good way
+              </p>
+              <h6 class="p-3"><i class="fa-regular fa-circle-user"></i>Avinash Kumar</h6>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#userReviewsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bg-secondary rounded-circle"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#userReviewsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon bg-secondary rounded-circle"></span>
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+  <hr class="mx-5">
+
+  <div class="container-fluid bg-white">
+    <div class="row align-items-center">
+      <div class="col-lg-6 col-12 p-5 d-flex justify-content-center ">
+        <img src="https://www.practostatic.com/consumer-home/desktop/images/1597423628/footer-img.png" alt=""
+          class="w-75">
+      </div>
+
+
+      <div class=" col-lg-6 col-12 p-5 ">
+        <h3 class="fw-bold">Download the Practo App</h3>
+        <p>Access video consultation with India’s top doctors on the Practo app. Connect with doctors online, available
+          24/7, from the comfort of your home.</p>
+        <h5 class="mt-5">Get the link to download the app</h5>
+
+        <form class="d-flex" role="form">
+          <div class="input-group">
+            <span class="input-group-text">+91</span>
+            <input class="form-control me-2 p-3" type="tel" placeholder="Enter Phone Number" />
+            <button class="btn btn-info text-white" type="submit">Send SMS</button>
+          </div>
+        </form>
+
+        <div class="d-flex ">
+          <div class="d-flex g-3 mt-4 me-2">
+            <button class="btn btn-dark text-white">Google Store
+              <a href="" target="_blank">
+                <i class="fa-brands fa-google-play ms-0"></i>
+              </a>
+            </button>
+          </div>
+
+          <div class="d-flex  g-3 mt-4 ">
+            <button class="btn btn-dark text-white">App Store
+              <a href="" target="_blank">
+                <i class="fa-brands fa-app-store"></i>
+              </a>
+            </button>
+          </div>
+        </div>
+
+
+
+
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer  p-5 text-white">
+    <div class="container ">
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-6 g-4">
+        <div class="col d-flex flex-column">
+          <h6>Practo</h6>
+          <a href="#" class="text-decoration-none text-white nav-link small">About</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Blog</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Careers</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Press</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Contact Us</a>
+        </div>
+
+        <div class="col d-flex flex-column">
+          <h6>For Patients</h6>
+          <a href="#" class="text-decoration-none text-white nav-link small">Search for Doctors</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Search for Clinics</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Search for Hospitals</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Surgery Costs</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Book Diagnostic Tests</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Practo Plus</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Read Health Articles</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Read about Medicines</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Practo drive</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Health app</a>
+        </div>
+
+        <div class="col d-flex flex-column">
+          <h6>For Doctors</h6>
+          <a href="#" class="text-decoration-none text-white nav-link small">Practo Profile</a>
+          <h6 class="mt-5">For Clinics</h6>
+          <a href="#" class="text-decoration-none text-white nav-link small">Ray by Practo</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Practo Reach</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Ray Tab</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Practo Pro</a>
+        </div>
+
+        <div class="col d-flex flex-column">
+          <h6>For Hospitals</h6>
+          <a href="#" class="text-decoration-none text-white nav-link small">Insta by Practo</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Qikwell by Practo</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Practo Profile</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Practo Reach</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Practo Drive</a>
+          <h6 class="mt-5">For Corporates</h6>
+          <a href="#" class="text-decoration-none text-white nav-link small">Wellness Plans</a>
+
+        </div>
+
+        <div class="col d-flex flex-column">
+          <h6>More</h6>
+          <a href="#" class="text-decoration-none text-white nav-link small">Help</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Developers</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Privacy Policy</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Terms & Conditions</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">PCS T&C</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Healthcare Directory</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Practo Health Wiki</a>
+
+        </div>
+
+        <div class="col d-flex flex-column">
+          <h6>Social</h6>
+          <a href="#" class="text-decoration-none text-white nav-link small">Facebook</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Twitter</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Linkedin</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Youtube</a>
+          <a href="#" class="text-decoration-none text-white nav-link small">Github</a>
+        </div>
+      </div>
+      <div class="footer-logo text-center mt-5">
+        <div class=" logo-dot">
+          <span class="blue-dot"></span>
+          <h1 class="fw-bold fs-1 mb-0 footer-logo">practo</h1>
+          <span class="blue-dot"></span>
+        </div>
+        <p class="mt-2">Copyright © 2017, Practo. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
